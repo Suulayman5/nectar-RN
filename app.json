@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "nectar",
+    "slug": "nectar",
+    "version": "1.0.0",
+    "plugins": [
+      "./plugins/withWatermelonDB"
+    ],
+    "web": {
+      "favicon": "./src/assets/images/carrot.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "orientation": "portrait",
+    "icon": "./src/assets/images/carrot.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "bundleIdentifier": "com.suleiman.nectar"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/carrot.png",
+        "backgroundColor": "#ffffff"
+      },
+      "googleServicesFile": "./google-services.json",
+      "package": "com.suleiman.nectar"
+    }
+  }
+}

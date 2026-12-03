@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1011855949429",
+    "project_id": "nectar-d8dbe",
+    "storage_bucket": "nectar-d8dbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011855949429:android:d27b756775ef133aab023c",
+        "android_client_info": {
+          "package_name": "com.suleiman.nectar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011855949429-0utcgmu5oc8e5plo5gmf7l1bnitkjbn8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdVMsxt8CIQ6zGvd2m-Segg8G9XWMReco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011855949429-0utcgmu5oc8e5plo5gmf7l1bnitkjbn8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
